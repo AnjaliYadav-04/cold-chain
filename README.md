@@ -241,7 +241,7 @@ If these PDFs are not already in the repository, consider adding them under `doc
 **Anjali Yadav**
 
 - GitHub: https://github.com/AnjaliYadav-04
-- Repository: [cold-chain] https://github.com/AnjaliYadav-04/cold-chain
+- Repository: [Cold-Chain](https://github.com/AnjaliYadav-04/Cold-Chain)
 ---
 
 If you find this project useful, consider giving the repository a ⭐.
