@@ -2,7 +2,7 @@
 
 An agentic AI assistant for cold-chain logistics that helps control-tower operators investigate shipment risks through natural-language questions. The system is designed to bring fleet telemetry, weather context, and standard operating procedures (SOPs) into one workflow so operators can make faster, evidence-based decisions when cargo conditions may be at risk.
 
-**Repository:** [himanshu2285/cold-chain](https://github.com/himanshu2285/cold-chain)
+**Repository:** https://github.com/AnjaliYadav-04/cold-chain
 
 ## The Problem
 
@@ -238,11 +238,10 @@ If these PDFs are not already in the repository, consider adding them under `doc
 
 ## Author
 
-**Himanshu Mishra**
+**Anjali Yadav**
 
-- GitHub: [@himanshu2285](https://github.com/himanshu2285)
-- Repository: [cold-chain](https://github.com/himanshu2285/cold-chain)
-
+- GitHub: https://github.com/AnjaliYadav-04
+- Repository: [cold-chain] https://github.com/AnjaliYadav-04/cold-chain
 ---
 
 If you find this project useful, consider giving the repository a ⭐.
