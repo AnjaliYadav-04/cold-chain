@@ -115,7 +115,7 @@ It loads `data/raw/dynamic_supply_chain_logistics_dataset.csv` into the SQL Serv
 ### 1. Clone the repository
 
 ```bash
-git clone https://github.com/himanshu2285/cold-chain.git
+git clone https://github.com/AnjaliYadav-04/cold-chain.git
 cd cold-chain
 ```
 
